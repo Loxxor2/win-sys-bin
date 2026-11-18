@@ -1,13 +1,12 @@
 {
-  "version": "v1.12.0",
+  "version": "v1.13.0",
   
-  "notes": "# Novedades\n- Gráficos, meta mensual y reportes PDF/Excel en Balance\n- Crear cotizaciones, recibos y listas desde Clientes\n\n# Mejoras\n- Copiado y mejor paginación en Actividades\n- Ajustes en plantillas de contratos y correcciones de IA",  
-  
-  "pub_date": "2026-08-26T11:15:00Z",
+"notes": "# Novedades\n- **Facturación Electrónica (DTE):** Nuevo Perfil Fiscal / DTE, selector de Pruebas (00) y Producción (01) y plantillas DTE\n- **Briefings y Encuestas:** Creación de plantillas con variables dinámicas, asistente IA, vistas de respuestas del cliente y borrado con limpieza en la nube\n- **Equipo y Permisos:** Control de roles de administrador y visibilidad de módulos en un clic desde Perfil\n- **Catálogo de Servicios y Cotizaciones:** Nuevo catálogo maestro de servicios y reordenamiento de ítems con arrastrar y soltar (drag & drop)\n- **Balance y Reportes:** Gráficos, seguimiento de meta mensual y exportación mejorada en PDF y Excel\n- **Firmas y Vectores:** Soporte de firmas digitales en contratos y migración completa de íconos a gráficos vectoriales (SVG)\n\n# Mejoras\n- **Menú Lateral Reorganizado:** Nueva distribución por flujo diario de trabajo manteniendo el modo contraído\n- **Panel de Administración:** Acceso rápido exclusivo con Ctrl + F5 para administradores sin botones flotantes\n- **Flujo desde Clientes:** Creación directa de enlaces de briefing y encuestas desde la ficha del cliente\n\n# Correcciones\n- **Listado de Materiales:** Solucionado el error que impedía editar ítems dentro de listas guardadas\n- **Plantillas de Briefing:** Corregido el cierre de confirmación al eliminar plantillas",  
+  "pub_date": "2026-11-18T18:56:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTT3huRU9mMjlwTVRDWllDVi9WOXBTL1AvUFozSUFYRW5GaDNsL1VxRVBBaWorVnRjd3RLV2J1NkhkZTN3UEFWRERyd3RaOUNyL3ViMFk4amkvUmlndlFNUFhzcE00RmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDgxODIzCWZpbGU6R2VuUmVjaWJvXzEuMTIuMF94NjQtc2V0dXAubnNpcy56aXAKWEs0dDVNcVdNVktNcE5GUkEwY2Z4QjhtdU1vMThzTVoxMlM0WlFlbHZmSmo4bzZnZWFOa3FRSGpIR3orRllJdkhvNGlhZ2JqMEh3T0VZSDJWNEpxQWc9PQo=",
-      "url": "https://github.com/Loxxor2/win-sys-bin/releases/download/1.12.0/GenRecibo_1.12.0_x64-setup.nsis.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTT3huRU9mMjlwTWYyMHg2ZmIyYlg0VEdSaE94V2RtT2hOdy96ZWdCamJRV2FtNk1zcmJZZXUwOHRDT0h5b1JJeGF0UGUyM1N2VEwzdDhHRElFZEVyM240N3JhOWNNZlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDI3NjczCWZpbGU6R2VuUmVjaWJvXzEuMTMuMF94NjQtc2V0dXAubnNpcy56aXAKbHVWblZDSmkzTC9Ed2QwazVwQ2xMZXNndmFoSnd1Z2w2dHExRmt4WjJ6WnZ3cG9EOFlRL2t6YUMzSjBZZlAxUkF6MGNGMzQ1aVcxOWhtaW44dW53QVE9PQo=",
+      "url": "https://github.com/Loxxor2/win-sys-bin/releases/download/1.13.0/GenRecibo_1.13.0_x64-setup.nsis.zip"
     }
   }
 }
